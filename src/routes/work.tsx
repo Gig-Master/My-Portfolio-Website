@@ -51,17 +51,17 @@ export const Route = createFileRoute("/work")({
 
 const caseStudyGallery = [
   {
-    image: "/images/career-job-tracker.png",
+    image: "/images/career-job-tracker.webp",
     alt: "Sample job application tracker with company names, URLs, and contact fields blurred.",
     caption: "Sample job application tracker · identifying employer and contact fields blurred",
   },
   {
-    image: "/images/career-client-pipeline.png",
+    image: "/images/career-client-pipeline.webp",
     alt: "Sample client pitch tracker with business names, contact details, and online profiles blurred.",
     caption: "Sample client pipeline · business and contact details blurred",
   },
   {
-    image: "/images/career-payment-transactions.png",
+    image: "/images/career-payment-transactions.webp",
     alt: "Sample payment ledger with client names, invoice numbers, transaction references, and individual amounts blurred.",
     caption:
       "Sample payment transactions · client, reference, and individual amount fields blurred",
@@ -127,21 +127,21 @@ const websiteProjects = [
   {
     name: "Urban Flame Grill",
     description: "Restaurant website with menu, table booking and ordering buttons.",
-    image: "/images/urban-flame.jpg",
+    image: "/images/urban-flame.webp",
     alt: "Urban Flame Grill website home page",
     url: "https://restaurant-website-olive-omega.vercel.app/",
   },
   {
     name: "PrimeCare Medical Centre",
     description: "Clinic website with services, doctors and appointment booking.",
-    image: "/images/primecare.jpg",
+    image: "/images/primecare.webp",
     alt: "PrimeCare Medical Centre website home page",
     url: "https://clinic-website-nu-green.vercel.app/",
   },
   {
     name: "Royal Touch Beauty & Barber",
     description: "Salon website with services, gallery, pricing and booking.",
-    image: "/images/royal-touch.jpg",
+    image: "/images/royal-touch.webp",
     alt: "Royal Touch Beauty & Barber website home page",
     url: "https://salon-website-six-ivory.vercel.app/",
   },
@@ -167,7 +167,7 @@ function WorkPage() {
               className="project-preview"
               height="677"
               loading="lazy"
-              src="/images/jnb.jpg"
+              src="/images/jnb.webp"
               width="1400"
             />
             <div className="project-details">
@@ -243,7 +243,7 @@ function WorkPage() {
               alt="Executive dashboard showing career and business KPIs, reporting filters, data integrity checks, and performance charts."
               fetchPriority="high"
               height="926"
-              src="/images/career-dashboard.png"
+              src="/images/career-dashboard.webp"
               width="1906"
             />
             <figcaption>Sample dashboard · aggregate workbook view</figcaption>

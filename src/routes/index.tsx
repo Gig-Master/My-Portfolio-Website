@@ -34,7 +34,7 @@ function Index() {
           className="home-hero-image"
           fetchPriority="high"
           height="941"
-          src="/images/workspace.jpg"
+          src="/images/workspace.webp"
           width="1672"
         />
         <div className="home-hero-content">
@@ -74,7 +74,7 @@ function Index() {
                 className="work-feature-image"
                 height="677"
                 loading="lazy"
-                src="/images/jnb.jpg"
+                src="/images/jnb.webp"
                 width="1400"
               />
               <div className="work-feature-copy">
@@ -115,7 +115,7 @@ function Index() {
                 className="work-feature-image"
                 height="926"
                 loading="lazy"
-                src="/images/career-dashboard.png"
+                src="/images/career-dashboard.webp"
                 width="1906"
               />
               <div className="work-feature-copy">

@@ -20,7 +20,20 @@ export default defineConfig(({ command }) => ({
         client: { files: ["**/server/**"], specifiers: ["server-only"] },
       },
     }),
-    ...(command === "build" ? [nitro()] : []),
+    ...(command === "build"
+      ? [
+          nitro({
+            // Cache images in the browser/CDN so repeat visits are instant.
+            routeRules: {
+              "/images/**": {
+                headers: {
+                  "cache-control": "public, max-age=604800, stale-while-revalidate=86400",
+                },
+              },
+            },
+          }),
+        ]
+      : []),
     viteReact(),
   ],
   resolve: {

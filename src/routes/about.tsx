@@ -75,7 +75,7 @@ function AboutPage() {
               alt="Portrait of James Njoroge"
               height="768"
               loading="lazy"
-              src="/images/james.jpg"
+              src="/images/james.webp"
               width="640"
             />
           </figure>
